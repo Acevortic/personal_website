@@ -8,7 +8,6 @@ A clean, responsive portfolio website built with React, Vite, and Tailwind CSS t
 - **Modern UI**: Clean and professional design with smooth animations
 - **Sections**: Hero, About, Projects, Skills, Experience, and Contact
 - **Smooth Scrolling**: Navigation with smooth scroll between sections
-- **Contact Form**: Functional contact form (placeholder implementation)
 
 ## Getting Started
 

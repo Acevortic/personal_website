@@ -3,63 +3,37 @@ const Experience = () => {
     {
       id: 1,
       company: "Freelance",
-      role: "Solutions Architect",
-      duration: "August 2025 - Present",
-      location: "Austin, TX",
+      role: "Independent Software Engineer",
+      duration: "Aug 2025 – Present",
       description: [
-        `Architected and deployed an AI-driven lead qualification engine using twilio, openAI, and Elevenlabs, resulting in a 40% increase in sales-qualified leads (SQLs) and reducing manual vetting time by 85%.`,
-        `Engineered end-to-end workflow automations via Make and n8n, streamlining operations and saving an estimated 60+ manual hours per month.`,
-        `Optimized full-funnel digital marketing strategies, leveraging Google Ads and Google Search SEO frameworks to drive a 25% improvement in conversion rates and a significant boost in organic visibility, as well as web traffic.`,
-        `Accelerated development lifecycles by utilizing Cursor for rapid prototyping and deployment of complex workflows, reducing implementation time by 30%.`,
-        `Consulted directly with business owners to audit legacy systems and implement scalable architectures that bridge the gap between manual processes and autonomous AI operations.`
+        `Built AI-powered lead qualification and workflow integrations with Twilio, OpenAI, ElevenLabs, Make and n8n; estimated 40% increase in qualified leads and 60+ hours/month of manual work saved.`,
       ],
     },
     {
       id: 2,
       company: "Adaptive Insurance",
-      role: "Software Engineer",
-      duration: "May 2025 - August 2025",
-      location: "Bee Cave, TX",
+      role: "Software Engineer (Contract)",
+      duration: "May – Aug 2025",
       description: [
-        `Architect and maintain NestJS microservices ingesting real-time weather and geospatial data streams, supporting
-        automated insurance trigger detection across multiple climate types.`,
-        `Design and optimize PostgreSQL schemas and queries for high-volume event data, improving data access speed and
-        system reliability by 30%.`,
-        `Deploy and scale services on AWS, enhancing fault tolerance and reducing response latency by 15%.`,
-        `Build secure APIs enabling automated payout workflows and policy event verification, cutting manual intervention and
-        speeding processing time for the CEO by 80%.`
+        `Built NestJS, TypeScript and PostgreSQL APIs for weather-driven insurance workflows, including NIPR producer-compliance verification; estimated 30% improvement in data access speed.`,
       ],
     },
     {
       id: 3,
-      company: "Dun and Bradstreet (D&B)",
+      company: "Dun & Bradstreet",
       role: "Software Engineering Intern",
-      duration: "May 2024 - August 2024",
-      location: "Austin, TX",
+      duration: "May – Aug 2024",
       description: [
-        `Architected and executed core elements of a website redesign, enhancing user experience for over 12 million monthly
-        visitors and increasing functionality with a 20% uplift in user engagement metrics.`,
-        `Built and sustained scalable, high-efficiency features using XML, React, TypeScript, and Java, achieving 99.9% uptime
-        and cutting maintenance overhead by 15% through streamlined codebases.`,
-        `Built customer-facing solutions with Adobe Experience Manager (AEM), boosting performance by 30% and cutting
-        deployment time by 25% through a streamlined production pipeline.`,
+        `Built customer-facing redesign components and Adobe Experience Manager redirects using React, TypeScript, Java and XML.`,
       ],
     },
     {
       id: 4,
-      company: "Amazon.com",
+      company: "Amazon",
       role: "Software Engineering Intern",
-      duration: "May 2023 - August 2023",
-      location: "Austin, TX",
+      duration: "May – Aug 2023",
       description: [
-        `Developed and deployed a customer-facing feature for 50M+ Amazon users to manage cross-context ads, ensuring 100%
-        regulatory compliance and improving audit efficiency by 35%.`,
-        `Navigated ambiguous project requirements and spearheaded critical design decisions, delivering a fully functional
-        internal Amazon solution that reduced operational delays by 20% within three months.`,
-        `Executed end-to-end deployment across beta, gamma, and production stages, leveraging Mockito unit tests to achieve
-        98% test coverage and validate functionality and compliance with zero critical defects.`,
-        `Built and maintained scalable features using Java and React, boosting system reliability to 99.95% uptime and enhancing
-        performance by 25% through optimized code.`
+        `Built a customer-facing advertising privacy feature in Java and React; wrote Mockito unit tests to support compliance requirements.`,
       ],
     },
   ]
@@ -82,7 +56,6 @@ const Experience = () => {
                 </div>
                 <div className="mt-2 md:mt-0 text-right">
                   <p className="text-gray-600 dark:text-gray-300 font-medium">{exp.duration}</p>
-                  <p className="text-gray-500 dark:text-gray-400 text-sm">{exp.location}</p>
                 </div>
               </div>
               
