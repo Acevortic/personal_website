@@ -1,3 +1,4 @@
+import { profile } from '../data/profile'
 import { useState, useEffect } from 'react'
 
 const Navbar = () => {
@@ -85,7 +86,7 @@ const Navbar = () => {
               onClick={() => scrollToSection('hero')}
               className="text-xl font-bold text-gray-800 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
             >
-              Portfolio
+              {profile.name}
             </button>
           </div>
 

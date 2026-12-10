@@ -1,21 +1,10 @@
 const Skills = () => {
   const skillCategories = [
-    {
-      category: "Frontend",
-      skills: ["React", "Vue.js", "TypeScript", "HTML5", "CSS3", "Tailwind CSS",],
-    },
-    {
-      category: "Backend",
-      skills: ["Node.js", "Express", "Python", "Django", "REST APIs", "Java", "NestJS"],
-    },
-    {
-      category: "Database",
-      skills: ["MongoDB", "PostgreSQL", "Redis"],
-    },
-    {
-      category: "Tools & Others",
-      skills: ["Git", "Cursor", "Claude Code", "Docker", "AWS", "CI/CD", "Jest", "Webpack", "Vite"],
-    },
+    { category: "Languages", skills: ["Python", "TypeScript", "JavaScript", "Java", "SQL", "Bash"] },
+    { category: "Backend & APIs", skills: ["Node.js", "NestJS", "FastAPI", "Fastify", "React", "REST", "WebSockets", "Webhooks"] },
+    { category: "Data", skills: ["PostgreSQL", "SQLite", "Redis"] },
+    { category: "Infra & Testing", skills: ["Linux", "Docker", "GitHub Actions", "Git", "pytest", "Vitest", "Mockito"] },
+    { category: "AI", skills: ["LLM APIs", "Tool use & agent workflows", "MCP", "Twilio", "ElevenLabs"] },
   ]
 
   return (
