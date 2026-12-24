@@ -78,3 +78,20 @@ The project uses Tailwind CSS. You can customize colors, fonts, and other design
 ## License
 
 This project is open source and available for personal use.
+
+## Updating the resume
+
+The resume PDF is exported from HTML, so a fresh export loses its hyperlinks.
+`scripts/resume_pdf.py` restores them and writes two copies: a master with the
+phone number (gitignored, for sending directly) and a public copy with the
+phone replaced by "Phone on request" (served by the site). It verifies the
+public copy carries no phone digits and exits nonzero if it does.
+
+```bash
+python3 -m venv .venv-resume && .venv-resume/bin/pip install -r scripts/requirements.txt
+.venv-resume/bin/python scripts/resume_pdf.py NEW_EXPORT.pdf \
+  --master Michael_DeCuire_Master_Resume.pdf \
+  --public public/Michael_DeCuire_Resume.pdf
+```
+
+The link URLs live at the top of the script; keep them in sync with `src/data/profile.js`.

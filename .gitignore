@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Resume master copy carries the phone number; never commit it
+Michael_DeCuire_Master_Resume.pdf
+.venv-resume/
